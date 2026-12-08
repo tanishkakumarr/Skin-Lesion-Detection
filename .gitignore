@@ -1,0 +1,31 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Dataset
+dataset/
+
+# Environment files
+.env
+.env.*
+
+# Keep trained model and class names!
+# Do not ignore backend/model/*.keras
+# Do not ignore backend/model/class_names.json
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# User database and uploaded images
+backend/*.db
+backend/uploads/

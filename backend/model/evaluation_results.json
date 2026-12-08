@@ -1,0 +1,60 @@
+{
+  "test_accuracy": 0.7376950979232788,
+  "test_loss": 0.6160972118377686,
+  "classification_report": {
+    "BCC": {
+      "precision": 0.31186440677966104,
+      "recall": 0.9019607843137255,
+      "f1-score": 0.4634760705289673,
+      "support": 102.0
+    },
+    "Melanoma": {
+      "precision": 0.34285714285714286,
+      "recall": 0.37668161434977576,
+      "f1-score": 0.358974358974359,
+      "support": 223.0
+    },
+    "Nevus": {
+      "precision": 0.9351687388987566,
+      "recall": 0.785234899328859,
+      "f1-score": 0.853668423186056,
+      "support": 1341.0
+    },
+    "accuracy": 0.7376950780312125,
+    "macro avg": {
+      "precision": 0.5299634295118535,
+      "recall": 0.6879590993307868,
+      "f1-score": 0.5587062842297941,
+      "support": 1666.0
+    },
+    "weighted avg": {
+      "precision": 0.8177242444249107,
+      "recall": 0.7376950780312125,
+      "f1-score": 0.7635625430598666,
+      "support": 1666.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      92,
+      6,
+      4
+    ],
+    [
+      70,
+      84,
+      69
+    ],
+    [
+      133,
+      155,
+      1053
+    ]
+  ],
+  "class_names": [
+    "BCC",
+    "Melanoma",
+    "Nevus"
+  ],
+  "test_images": 1666
+}
